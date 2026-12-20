@@ -1,0 +1,9 @@
+{
+  "name": "brainybitz-ai-workforce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude-backed reasoning endpoint for the BrainyBitz AI Workforce GHL workflow",
+  "engines": {
+    "node": ">=18"
+  }
+}
